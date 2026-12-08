@@ -190,6 +190,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Aniimo · Updated 2026-12-06 · Shared under the MIT License*
+*Aniimo · Updated 2026-12-08 · Shared under the MIT License*
 
-<!-- rev 2026-12-06 -->
+<!-- rev 2026-12-08 -->
