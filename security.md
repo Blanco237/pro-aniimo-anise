@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Aniimo · Updated 2026-12-31 · Shared under the MIT License*
+*Aniimo · Updated 2027-01-01 · Shared under the MIT License*
